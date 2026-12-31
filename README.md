@@ -1,23 +1,26 @@
-# online-library-manegement-system
-agile methodology assignment
-# User Stories
+# Online Library Management System
 
-## Online Library Management System
+**Agile Methodology Assignment**
 
-1. As a user, I want to register an account
-   so that I can access the library.
+## Project Description
+An Online Library Management System is developed using Agile Methodology. It helps users search, borrow and return books online.
 
-2. As a user, I want to login
-   so that I can access my account.
+## Project Objectives
+1. User Registration
+2. User Login
+3. Search Books
+4. Borrow Books
+5. Return Books
+6. Check Book Availability
 
-3. As a user, I want to search books
-   so that I can find books easily.
+## Agile Methodology
+This project follows Agile Scrum Methodology.
 
-4. As a student, I want to borrow books
-   so that I can read them.
+## Sprint 1 Goal
+To develop user registration, login, book searching and book availability features.
 
-5. As a student, I want to return books
-   so that others can borrow them.
+## Sprint Duration
+10 Days
 
-6. As a user, I want to check book availability
-   so that I can know which books are available.
+## Project Status
+Sprint 1 Planning Completed.
